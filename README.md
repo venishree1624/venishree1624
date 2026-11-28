@@ -60,24 +60,44 @@ int main(void) {
 
 ## 🛠️ Tech Stack
 
-**Embedded & Hardware**
+**Languages**
 
-![ESP32](https://img.shields.io/badge/ESP32-0a1a2f?style=for-the-badge&logo=espressif&logoColor=00d4ff)
 ![C](https://img.shields.io/badge/C-0a1a2f?style=for-the-badge&logo=c&logoColor=00d4ff)
 ![C++](https://img.shields.io/badge/C++-0a1a2f?style=for-the-badge&logo=cplusplus&logoColor=00d4ff)
+![Python](https://img.shields.io/badge/Python-0a1a2f?style=for-the-badge&logo=python&logoColor=00d4ff)
+
+**Hardware & Embedded**
+
+![ESP32](https://img.shields.io/badge/ESP32-0a1a2f?style=for-the-badge&logo=espressif&logoColor=00d4ff)
 ![Arduino](https://img.shields.io/badge/Arduino-0a1a2f?style=for-the-badge&logo=arduino&logoColor=00d4ff)
 
-**Programming & AI**
+**IoT & Protocols**
+
+![MQTT](https://img.shields.io/badge/MQTT-0a1a2f?style=for-the-badge&logo=mqtt&logoColor=00d4ff)
+![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0a1a2f?style=for-the-badge&logoColor=00d4ff)
+![TLS/SSL](https://img.shields.io/badge/TLS%2FSSL-0a1a2f?style=for-the-badge&logoColor=00d4ff)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-0a1a2f?style=for-the-badge&logoColor=00d4ff)
+![Blynk](https://img.shields.io/badge/Blynk-0a1a2f?style=for-the-badge&logo=blynk&logoColor=00d4ff)
+
+**AI, ML & Data**
 
 ![Python](https://img.shields.io/badge/Python-0a1a2f?style=for-the-badge&logo=python&logoColor=00d4ff)
-![AI/ML](https://img.shields.io/badge/AI_%26_ML-0a1a2f?style=for-the-badge&logo=tensorflow&logoColor=00d4ff)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-0a1a2f?style=for-the-badge&logo=scikitlearn&logoColor=00d4ff)
+![NLP](https://img.shields.io/badge/NLP-0a1a2f?style=for-the-badge&logoColor=00d4ff)
+![Power BI](https://img.shields.io/badge/Power_BI-0a1a2f?style=for-the-badge&logo=powerbi&logoColor=00d4ff)
 
-**Tools**
+**Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-0a1a2f?style=for-the-badge&logo=git&logoColor=00d4ff)
+![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-0a1a2f?style=for-the-badge&logo=arduino&logoColor=00d4ff)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-0a1a2f?style=for-the-badge&logo=espressif&logoColor=00d4ff)
+![KiCad](https://img.shields.io/badge/KiCad-0a1a2f?style=for-the-badge&logo=kicad&logoColor=00d4ff)
+![MATLAB](https://img.shields.io/badge/MATLAB-0a1a2f?style=for-the-badge&logo=mathworks&logoColor=00d4ff)
+![Wokwi](https://img.shields.io/badge/Wokwi-0a1a2f?style=for-the-badge&logoColor=00d4ff)
 ![GitHub](https://img.shields.io/badge/GitHub-0a1a2f?style=for-the-badge&logo=github&logoColor=00d4ff)
-![VS Code](https://img.shields.io/badge/VS_Code-0a1a2f?style=for-the-badge&logo=visualstudiocode&logoColor=00d4ff)
+![Google Colab](https://img.shields.io/badge/Google_Colab-0a1a2f?style=for-the-badge&logo=googlecolab&logoColor=00d4ff)
+![Kaggle](https://img.shields.io/badge/Kaggle-0a1a2f?style=for-the-badge&logo=kaggle&logoColor=00d4ff)
+
 
 ---
 
-<p align="center"><i>Always learning, always building. ⚡</i></p>
+<p align="center"><i>Always learning, Always building. ✨</i></p>
