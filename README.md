@@ -30,8 +30,8 @@ typedef struct {
 
 int main(void) {
     Engineer venishree = {
-        .name      = "Venishree",
-        .role      = "Final-year ECE Student",
+        .name      = "Venishree T",
+        .role      = "Final-year ECE Student | 2027",
         .interests = {"Embedded Systems", "IoT", "AI & ML"},
         .recharge  = {"Listening to music", "Writing poems",
                       "Watching movies", "Classical dancing"},
