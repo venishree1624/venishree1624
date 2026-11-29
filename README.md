@@ -78,30 +78,29 @@ int main(void) {
 **IoT & Protocols**
 
 ![MQTT](https://img.shields.io/badge/MQTT-0a1a2f?style=for-the-badge&logo=mqtt&logoColor=00d4ff)
-![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![TLS/SSL](https://img.shields.io/badge/TLS%2FSSL-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![ThingSpeak](https://img.shields.io/badge/ThingSpeak-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![Blynk](https://img.shields.io/badge/Blynk-0a1a2f?style=for-the-badge&logo=blynk&logoColor=00d4ff)
+![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTUgMTIuNTVhMTEgMTEgMCAwIDEgMTQuMDggMCIvPjxwYXRoIGQ9Ik0xLjQyIDlhMTYgMTYgMCAwIDEgMjEuMTYgMCIvPjxwYXRoIGQ9Ik04LjUzIDE2LjExYTYgNiAwIDAgMSA2Ljk1IDAiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjIwIiByPSIxIiBmaWxsPSIjMDBkNGZmIi8%2BPC9zdmc%2B)
+![TLS/SSL](https://img.shields.io/badge/TLS%2FSSL-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iMTEiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMSIgcng9IjIiLz48cGF0aCBkPSJNNyAxMVY3YTUgNSAwIDAgMSAxMCAwdjQiLz48L3N2Zz4%3D)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxOGgxOCIvPjxwYXRoIGQ9Ik03IDE1bDQtNSAzIDMgNS03Ii8%2BPC9zdmc%2B)
+![Blynk](https://img.shields.io/badge/Blynk-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNyIgeT0iMiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjIwIiByeD0iMiIvPjxwYXRoIGQ9Ik0xMSAxOGgyIi8%2BPC9zdmc%2B)
 
 **AI, ML & Data**
 
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-0a1a2f?style=for-the-badge&logo=scikitlearn&logoColor=00d4ff)
-![NLP](https://img.shields.io/badge/NLP-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![AI Agents](https://img.shields.io/badge/AI_Agents-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![RAG](https://img.shields.io/badge/RAG-0a1a2f?style=for-the-badge&logoColor=00d4ff)
-![Power BI](https://img.shields.io/badge/Power_BI-0a1a2f?style=for-the-badge&logo=powerbi&logoColor=00d4ff)
+![NLP](https://img.shields.io/badge/NLP-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIxIDE1YTIgMiAwIDAgMS0yIDJIN2wtNCA0VjVhMiAyIDAgMCAxIDItMmgxNGEyIDIgMCAwIDEgMiAyeiIvPjxwYXRoIGQ9Ik04IDloOE04IDEzaDUiLz48L3N2Zz4%3D)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNCIgeT0iOCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEyIiByeD0iMyIvPjxwYXRoIGQ9Ik0xMiA4VjQiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjMiIHI9IjEiLz48Y2lyY2xlIGN4PSI5IiBjeT0iMTQiIHI9IjEuMiIgZmlsbD0iIzAwZDRmZiIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iMTQiIHI9IjEuMiIgZmlsbD0iIzAwZDRmZiIvPjwvc3ZnPg%3D%3D)
+![RAG](https://img.shields.io/badge/RAG-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjExIiBjeT0iNSIgcng9IjciIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxMGMwIDEuNyAzLjEgMyA3IDMiLz48cGF0aCBkPSJNMTggNXY1Ii8%2BPGNpcmNsZSBjeD0iMTciIGN5PSIxNiIgcj0iMyIvPjxwYXRoIGQ9Ik0xOS4yIDE4LjJMMjIgMjEiLz48L3N2Zz4%3D)
+![Power BI](https://img.shields.io/badge/Power_BI-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTUgMjFWMTJNMTIgMjFWNE0xOSAyMVY5Ii8%2BPC9zdmc%2B)
 
 **Tools & Platforms**
 
 ![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-0a1a2f?style=for-the-badge&logo=arduino&logoColor=00d4ff)
 ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-0a1a2f?style=for-the-badge&logo=espressif&logoColor=00d4ff)
 ![KiCad](https://img.shields.io/badge/KiCad-0a1a2f?style=for-the-badge&logo=kicad&logoColor=00d4ff)
-![MATLAB](https://img.shields.io/badge/MATLAB-0a1a2f?style=for-the-badge&logo=mathworks&logoColor=00d4ff)
-![Wokwi](https://img.shields.io/badge/Wokwi-0a1a2f?style=for-the-badge&logoColor=00d4ff)
+![MATLAB](https://img.shields.io/badge/MATLAB-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIgMTlMOSA3bDQgNyAzLTQgNiA5eiIvPjwvc3ZnPg%3D%3D)
+![Wokwi](https://img.shields.io/badge/Wokwi-0a1a2f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgNEw4IDIwTDEyIDhMMTYgMjBMMjEgNCIvPjxjaXJjbGUgY3g9IjMiIGN5PSI0IiByPSIyIiBmaWxsPSIjMGExYTJmIi8%2BPGNpcmNsZSBjeD0iOCIgY3k9IjIwIiByPSIyIiBmaWxsPSIjMGExYTJmIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI4IiByPSIyIiBmaWxsPSIjMGExYTJmIi8%2BPGNpcmNsZSBjeD0iMTYiIGN5PSIyMCIgcj0iMiIgZmlsbD0iIzBhMWEyZiIvPjxjaXJjbGUgY3g9IjIxIiBjeT0iNCIgcj0iMiIgZmlsbD0iIzBhMWEyZiIvPjwvc3ZnPg%3D%3D)
 ![GitHub](https://img.shields.io/badge/GitHub-0a1a2f?style=for-the-badge&logo=github&logoColor=00d4ff)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-0a1a2f?style=for-the-badge&logo=googlecolab&logoColor=00d4ff)
 ![Kaggle](https://img.shields.io/badge/Kaggle-0a1a2f?style=for-the-badge&logo=kaggle&logoColor=00d4ff)
-
 
 ---
 
