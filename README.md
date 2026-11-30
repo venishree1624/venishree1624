@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Venishree T - Embedded & IoT Developer" width="100%" />
+  <img src="banner.svg" alt="Venishree T - Embedded Systems, IoT & AI Developer" width="100%" />
 </p>
 
 <p align="center">
