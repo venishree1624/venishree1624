@@ -35,7 +35,7 @@ int main(void) {
         .interests = {"Embedded Systems", "IoT", "AI & ML"},
         .recharge  = {"Listening to music", "Writing poems",
                       "Watching movies", "Classical dancing"},
-        .motto     = "Turning code into circuits ⚡"
+        .motto     = "From Circuits to Code ⚡"
     };
 
     printf("Name      : %s\n", venishree.name);
